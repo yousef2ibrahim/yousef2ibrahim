@@ -5,7 +5,7 @@
 <h1 align="center">Hi, I'm Yousef Ibrahim 👋</h1>
 
 <p align="center">
-  <b>Backend Developer (.NET) · Library & Information Science Student</b><br>
+  <b>Backend Developer (.NET) · Library & Information Science</b><br>
   Cairo, Egypt
 </p>
 
